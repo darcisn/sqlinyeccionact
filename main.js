@@ -5,11 +5,11 @@ const app = express();
 app.use(express.json());
 
 const db = mysql.createConnection({
-    host: 'mysql-10675c0a-darwingcisnero14-bb60.k.aivencloud.com',
+    host: 'ingresar host',
     user: 'avnadmin',
-    password: 'AVNS_7nQD2DtMpsup_VIeB8s',
+    password: 'ingresar contraseña',
     database: 'seguridad_sql',
-    port: 22991
+    port: ingresar puerto
 });
 
 
@@ -55,4 +55,5 @@ app.get('/login-vulnerable', (req, res) => {
 
 app.listen(3000, () => {
     console.log( 'Server running on port 3000' );
+
 })
